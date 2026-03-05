@@ -1,0 +1,18 @@
+{
+  "manifest_version": 3,
+  "name": "Debug Scroll with CSS",
+  "version": "1.0",
+  "description": "Adds a green inset box-shadow to all elements for visual debugging.",
+  "icons": {
+    "48": "icon48.png",
+    "128": "icon128.png"
+  },
+  "action": {
+    "default_icon": "icon48.png",
+    "default_title": "Toggle Debug Outlines"
+  },
+  "permissions": ["activeTab", "scripting"],
+  "background": {
+    "service_worker": "background.js"
+  }
+}
